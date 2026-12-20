@@ -7,7 +7,7 @@ import re
 import subprocess
 import sys
 
-REPO = "FranklyCreative/FrameOne-Releases"
+REPO = "FranklyCreative/ScreenRig-Releases"
 SIGNER = "98ee7414a8d49d67e0885ccc1e91667af358b2b48a002fb00c9c5f3263e3b511"
 
 
