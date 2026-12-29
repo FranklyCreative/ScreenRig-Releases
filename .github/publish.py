@@ -61,7 +61,8 @@ def gh(*args):
 def publish(apk, checksum, tag, code):
     check_upgrade(json.loads(gh("api", f"repos/{REPO}/releases/latest")), tag, code)
     notes = (f"Signed arm64-v8a ScreenRig Android update.\n\n- versionName: {tag[1:]}\n"
-             f"- versionCode: {code}\n- SHA-256 checksum included for in-app verification.")
+             f"- versionCode: {code}\n- SHA-256 checksum included for in-app verification.\n\n"
+             "[Installation and troubleshooting](https://frankonedigital.com/screenrig#install-help) · [Requirements](https://frankonedigital.com/screenrig#requirements)")
     files = [apk, checksum]
     endpoint = f"repos/{REPO}/releases"
     draft = next((r for r in json.loads(gh("api", endpoint))
